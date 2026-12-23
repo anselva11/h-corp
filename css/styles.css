@@ -1,0 +1,166 @@
+/* ==========================================================================
+   HANSAI CORP — Institutional Editorial Stylesheet
+   Palette:
+     Primary:   #071B35 (Deep Navy Blue)
+     Secondary: #FFFFFF (White)
+     Accent:    #31577C (Steel Blue)
+     Neutral:   #F3F5F7 (Light Gray)
+     Text:      #202B38 (Charcoal)
+   ========================================================================== */
+
+:root {
+  --hc-navy: #071B35;
+  --hc-navy-deep: #041124;
+  --hc-steel: #31577C;
+  --hc-steel-light: #4A749C;
+  --hc-neutral: #F3F5F7;
+  --hc-border: #DCE2E8;
+  --hc-charcoal: #202B38;
+  --hc-muted: #526071;
+  --hc-white: #FFFFFF;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: var(--hc-charcoal);
+  background-color: var(--hc-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+}
+
+/* Custom subtle institutional scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--hc-neutral);
+}
+::-webkit-scrollbar-thumb {
+  background: #9FB0C2;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--hc-steel);
+}
+
+/* Subtle architectural grid background for institutional sections */
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(7, 27, 53, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(7, 27, 53, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-navy-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+/* Editorial underline link */
+.nav-link {
+  position: relative;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 1.5px;
+  background-color: currentColor;
+  transition: width 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Navbar state transitions */
+.site-header {
+  transition: background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.site-header.scrolled {
+  background-color: rgba(7, 27, 53, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 10px 30px -12px rgba(4, 17, 36, 0.35);
+}
+
+/* Portfolio card image zoom & elevation */
+.portfolio-card {
+  transition: border-color 0.3s ease, box-shadow 0.35s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.portfolio-card:hover {
+  border-color: var(--hc-steel);
+  box-shadow: 0 18px 40px -18px rgba(7, 27, 53, 0.18);
+}
+.portfolio-card .portfolio-img {
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.portfolio-card:hover .portfolio-img {
+  transform: scale(1.04);
+}
+
+/* Map corridor pulse animation */
+@keyframes corridorPulse {
+  0%, 100% {
+    stroke-dashoffset: 0;
+    opacity: 0.75;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.corridor-arc {
+  stroke-dasharray: 5 5;
+  animation: corridorFlow 22s linear infinite;
+}
+
+@keyframes corridorFlow {
+  to {
+    stroke-dashoffset: -160;
+  }
+}
+
+.hq-pulse {
+  transform-origin: center;
+  animation: hqRing 3s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes hqRing {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+
+/* Ensure Framer Motion reveal targets avoid layout jump */
+[data-reveal] {
+  will-change: opacity, transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .corridor-arc,
+  .hq-pulse {
+    animation: none;
+  }
+  .portfolio-card:hover .portfolio-img {
+    transform: none;
+  }
+}

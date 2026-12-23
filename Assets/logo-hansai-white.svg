@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 110" fill="none" role="img" aria-label="Hansai Corp">
+  <!-- Stylized H with upward sweeping arc matching official Assets/Logo Hansai.jpeg -->
+  <g>
+    <!-- Left vertical pillar (upper segment) -->
+    <polygon points="56,14 82,10 73,57 49,73" fill="#FFFFFF"/>
+    <!-- Left vertical pillar (lower segment below arc) -->
+    <polygon points="46,81 66,68 62,92 43,95" fill="#FFFFFF"/>
+    <!-- Right vertical pillar (upper segment) -->
+    <polygon points="103,8 128,4 123,31 99,45" fill="#FFFFFF"/>
+    <!-- Right vertical pillar (lower segment below arc) -->
+    <polygon points="96,52 120,38 109,90 85,93" fill="#FFFFFF"/>
+    <!-- Dynamic sweeping upward arc cutting across H -->
+    <path d="M26,99 C48,66 86,39 144,24 C101,42 64,67 33,101 Z" fill="#FFFFFF"/>
+    <path d="M26,99 C48,66 86,39 144,24" stroke="#CBD5E1" stroke-width="0.9" stroke-opacity="0.55"/>
+  </g>
+  <text x="134" y="88" fill="#FFFFFF" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-size="30" font-weight="500" letter-spacing="-0.02em">Corp</text>
+</svg>

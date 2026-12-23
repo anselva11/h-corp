@@ -1,0 +1,850 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HANSAI CORP | Indonesian Diversified Corporate Holding Group</title>
+  <meta
+    name="description"
+    content="Hansai Corp is an Indonesian diversified business holding group headquartered in Jakarta, overseeing operating companies across logistics, renewable energy, construction, international trade, and agribusiness."
+  />
+  <meta property="og:title" content="HANSAI CORP | Building Businesses. Connecting Industries. Creating Growth." />
+  <meta
+    property="og:description"
+    content="Indonesian diversified business group headquartered in Jakarta, Indonesia."
+  />
+  <meta property="og:image" content="./Assets/Logo%20Hansai.jpeg" />
+  <link rel="icon" type="image/svg+xml" href="./Assets/logo-hansai-white.svg" />
+
+  <!-- Typography: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#071B35',
+              deep: '#041124',
+              soft: '#0D2647'
+            },
+            steel: {
+              DEFAULT: '#31577C',
+              light: '#4A749C'
+            },
+            neutralbg: '#F3F5F7',
+            charcoal: '#202B38',
+            muted: '#526071',
+            hairline: '#DCE2E8'
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body class="bg-white text-charcoal antialiased selection:bg-[#071B35] selection:text-white">
+
+  <!-- ========================================================================
+       FIXED NAVIGATION BAR
+       ======================================================================== -->
+  <header
+    id="site-header"
+    class="site-header fixed top-0 left-0 right-0 z-50 bg-[#071B35]/90 border-b border-white/10"
+  >
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Brand Identity -->
+      <a
+        href="#home"
+        class="flex items-center gap-3 shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/60"
+        aria-label="Hansai Corp Home"
+      >
+        <img
+          src="./Assets/logo-hansai-white.svg"
+          alt="Hansai Corp Logo"
+          class="h-10 w-auto object-contain"
+        />
+        <div class="hidden sm:flex flex-col leading-none border-l border-white/15 pl-3">
+          <span class="font-display text-sm font-bold tracking-[0.16em] text-white">HANSAI CORP</span>
+          <span class="text-[10px] tracking-[0.2em] uppercase text-slate-300 mt-1">Jakarta, Indonesia</span>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="hidden xl:flex items-center gap-6" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active text-[13px] font-medium text-slate-200 hover:text-white transition-colors">Home</a>
+        <a href="#about" class="nav-link text-[13px] font-medium text-slate-200 hover:text-white transition-colors">About Us</a>
+        <a href="#businesses" class="nav-link text-[13px] font-medium text-slate-200 hover:text-white transition-colors">Our Businesses</a>
+        <a href="#presence" class="nav-link text-[13px] font-medium text-slate-200 hover:text-white transition-colors">Our Presence</a>
+        <a href="#sustainability" class="nav-link text-[13px] font-medium text-slate-200 hover:text-white transition-colors">Sustainability</a>
+        <a href="#news" class="nav-link text-[13px] font-medium text-slate-200 hover:text-white transition-colors">News</a>
+        <a href="#careers" class="nav-link text-[13px] font-medium text-slate-200 hover:text-white transition-colors">Careers</a>
+        <a href="#contact" class="nav-link text-[13px] font-medium text-slate-200 hover:text-white transition-colors">Contact</a>
+      </nav>
+
+      <!-- Prominent CTA & Mobile Menu Toggle -->
+      <div class="flex items-center gap-3">
+        <button
+          type="button"
+          data-inquiry-intent="Business Partnership"
+          class="hidden sm:inline-flex items-center gap-2 bg-white hover:bg-[#F3F5F7] text-[#071B35] text-xs font-bold uppercase tracking-[0.14em] px-5 py-3 transition-colors cursor-pointer"
+        >
+          <span>Business Inquiry</span>
+        </button>
+
+        <button
+          id="mobile-menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu"
+          class="xl:hidden inline-flex items-center justify-center p-2.5 text-slate-200 hover:text-white border border-white/15 hover:border-white/30 transition-colors cursor-pointer"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="hidden xl:hidden bg-[#041124] border-t border-white/10">
+      <div class="px-4 sm:px-6 py-5 space-y-1">
+        <a href="#home" class="block px-3 py-2.5 text-sm font-medium text-slate-200 hover:text-white hover:bg-white/5">Home</a>
+        <a href="#about" class="block px-3 py-2.5 text-sm font-medium text-slate-200 hover:text-white hover:bg-white/5">About Us</a>
+        <a href="#businesses" class="block px-3 py-2.5 text-sm font-medium text-slate-200 hover:text-white hover:bg-white/5">Our Businesses</a>
+        <a href="#presence" class="block px-3 py-2.5 text-sm font-medium text-slate-200 hover:text-white hover:bg-white/5">Our Presence</a>
+        <a href="#governance" class="block px-3 py-2.5 text-sm font-medium text-slate-200 hover:text-white hover:bg-white/5">Corporate Governance</a>
+        <a href="#sustainability" class="block px-3 py-2.5 text-sm font-medium text-slate-200 hover:text-white hover:bg-white/5">Sustainability</a>
+        <a href="#news" class="block px-3 py-2.5 text-sm font-medium text-slate-200 hover:text-white hover:bg-white/5">News &amp; Insights</a>
+        <a href="#careers" class="block px-3 py-2.5 text-sm font-medium text-slate-200 hover:text-white hover:bg-white/5">Careers</a>
+        <a href="#contact" class="block px-3 py-2.5 text-sm font-medium text-slate-200 hover:text-white hover:bg-white/5">Contact</a>
+        <div class="pt-3">
+          <button
+            type="button"
+            data-inquiry-intent="Business Partnership"
+            class="w-full bg-white text-[#071B35] text-xs font-bold uppercase tracking-[0.16em] px-4 py-3.5 text-center cursor-pointer"
+          >
+            Business Inquiry
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         1. HOMEPAGE HERO
+         ====================================================================== -->
+    <section
+      id="home"
+      class="relative min-h-[92vh] lg:min-h-screen flex flex-col justify-between bg-[#071B35] text-white overflow-hidden pt-20"
+    >
+      <!-- Cinematic Corporate & Industrial Background -->
+      <div class="absolute inset-0 z-0 overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=85"
+          alt="Corporate headquarters architecture and modern business infrastructure"
+          data-parallax-hero
+          class="w-full h-full object-cover object-center opacity-45"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#041124]/95 via-[#071B35]/85 to-[#071B35]/60"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-[#041124] via-transparent to-[#041124]/40"></div>
+      </div>
+
+      <!-- Hero Content -->
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32 w-full my-auto">
+        <div class="max-w-4xl">
+          <div data-hero-animate data-delay="0.05" class="inline-flex items-center gap-3 mb-7">
+            <span class="w-10 h-[2px] bg-[#31577C] inline-block"></span>
+            <span class="text-xs font-semibold uppercase tracking-[0.26em] text-slate-300">
+              Hansai Corp &bull; Jakarta, Indonesia
+            </span>
+          </div>
+
+          <h1
+            data-hero-animate
+            data-delay="0.14"
+            class="font-display text-3xl sm:text-5xl lg:text-[58px] font-bold tracking-tight leading-[1.09] text-white mb-7"
+          >
+            BUILDING A STRONGER FUTURE THROUGH DIVERSIFIED BUSINESSES.
+          </h1>
+
+          <p
+            data-hero-animate
+            data-delay="0.22"
+            class="text-base sm:text-xl text-slate-200 leading-relaxed max-w-2xl mb-4"
+          >
+            Hansai Corp is an Indonesian diversified business group committed to building sustainable businesses, connecting industries, and creating long-term economic value across multiple sectors.
+          </p>
+
+          <p
+            data-hero-animate
+            data-delay="0.28"
+            class="text-xs sm:text-sm font-medium tracking-[0.12em] uppercase text-[#93C5FD] mb-10"
+          >
+            Building Businesses. Connecting Industries. Creating Growth.
+          </p>
+
+          <div data-hero-animate data-delay="0.34" class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+            <a
+              href="#businesses"
+              class="inline-flex items-center justify-center gap-3 bg-white hover:bg-[#F3F5F7] text-[#071B35] text-xs font-bold uppercase tracking-[0.18em] px-8 py-4 transition-colors"
+            >
+              <span>Discover Our Businesses</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a
+              href="#about"
+              class="inline-flex items-center justify-center gap-3 border border-white/40 hover:border-white hover:bg-white/10 text-white text-xs font-bold uppercase tracking-[0.18em] px-8 py-4 transition-colors"
+            >
+              <span>About Hansai Corp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Verified Institutional Holding Summary Bar -->
+      <div class="relative z-10 border-t border-white/15 bg-[#041124]/90 backdrop-blur-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 grid grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="border-l-2 border-[#31577C] pl-4">
+            <p class="font-display text-2xl sm:text-3xl font-bold text-white" data-count-target="5">5</p>
+            <p class="text-xs uppercase tracking-[0.16em] text-slate-300 mt-1">Operating Companies</p>
+          </div>
+          <div class="border-l-2 border-[#31577C] pl-4">
+            <p class="font-display text-2xl sm:text-3xl font-bold text-white" data-count-target="5">5</p>
+            <p class="text-xs uppercase tracking-[0.16em] text-slate-300 mt-1">Strategic Sectors</p>
+          </div>
+          <div class="border-l-2 border-[#31577C] pl-4">
+            <p class="font-display text-lg sm:text-xl font-bold text-white">Jakarta</p>
+            <p class="text-xs uppercase tracking-[0.16em] text-slate-300 mt-1">Corporate Headquarters</p>
+          </div>
+          <div class="border-l-2 border-[#31577C] pl-4">
+            <p class="font-display text-lg sm:text-xl font-bold text-white">National &amp; Global</p>
+            <p class="text-xs uppercase tracking-[0.16em] text-slate-300 mt-1">Business Connectivity</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         2. ABOUT HANSAI CORP
+         ====================================================================== -->
+    <section id="about" class="py-20 lg:py-28 bg-white border-b border-[#DCE2E8]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Header & Holding Introduction -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start mb-16">
+          <div data-reveal class="lg:col-span-6">
+            <div class="inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.22em] text-[#31577C] mb-4">
+              <span class="w-6 h-[1.5px] bg-[#31577C]"></span>
+              <span>About Hansai Corp</span>
+            </div>
+            <h2 class="font-display text-3xl sm:text-4xl lg:text-[42px] font-bold tracking-tight text-[#071B35] leading-[1.15] mb-6">
+              An Indonesian Holding Group Built for Industrial Endurance.
+            </h2>
+            <p class="text-base sm:text-lg text-[#202B38] leading-relaxed mb-5">
+              Headquartered in Jakarta, Indonesia, <strong>Hansai Corp</strong> operates as a diversified corporate holding group overseeing specialized operating companies across international freight and logistics, renewable energy and electrical infrastructure, civil construction, cross-border trade, and agro-industrial processing.
+            </p>
+            <p class="text-base text-[#526071] leading-relaxed mb-8">
+              By combining institutional governance at the holding level with operational specialization across each subsidiary, Hansai Corp builds resilient enterprises designed to connect strategic industries and deliver lasting value for partners, stakeholders, and Indonesia’s broader economy.
+            </p>
+
+            <!-- Corporate Vision Callout -->
+            <div class="bg-[#071B35] text-white p-7 sm:p-8 border-l-4 border-[#31577C]">
+              <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#93C5FD] mb-2.5">
+                Corporate Vision
+              </p>
+              <p class="font-display text-lg sm:text-xl font-semibold leading-relaxed">
+                “To become a respected Indonesian business group with sustainable growth, strong corporate governance, and international competitiveness.”
+              </p>
+            </div>
+          </div>
+
+          <!-- Corporate Mission & Visual -->
+          <div data-reveal data-delay="0.1" class="lg:col-span-6 space-y-8">
+            <div class="relative overflow-hidden border border-[#DCE2E8] bg-[#F3F5F7]">
+              <img
+                src="https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=1400&q=80"
+                alt="Industrial facility and corporate engineering operations"
+                loading="lazy"
+                data-parallax-media
+                class="w-full h-64 sm:h-72 object-cover object-center"
+              />
+              <div class="p-6 sm:p-8 bg-[#F3F5F7] border-t border-[#DCE2E8]">
+                <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#31577C] mb-3">
+                  Corporate Mission
+                </p>
+                <ul id="mission-list" class="divide-y divide-[#DCE2E8]"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Corporate Values Grid -->
+        <div class="pt-10 border-t border-[#DCE2E8]">
+          <div data-reveal class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-[0.22em] text-[#31577C] mb-2">
+                Institutional Principles
+              </p>
+              <h3 class="font-display text-2xl sm:text-3xl font-bold text-[#071B35]">
+                Our Corporate Values
+              </h3>
+            </div>
+            <p class="text-sm text-[#526071] max-w-md">
+              Six foundational principles guiding executive leadership, subsidiary governance, and commercial conduct across the group.
+            </p>
+          </div>
+          <div id="values-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. OUR BUSINESS PORTFOLIO
+         ====================================================================== -->
+    <section id="businesses" class="py-20 lg:py-28 bg-[#F3F5F7] bg-architectural-grid border-b border-[#DCE2E8]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div data-reveal class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div class="max-w-3xl">
+            <div class="inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.22em] text-[#31577C] mb-3">
+              <span class="w-6 h-[1.5px] bg-[#31577C]"></span>
+              <span>Our Business Portfolio</span>
+            </div>
+            <h2 class="font-display text-3xl sm:text-4xl lg:text-[42px] font-bold tracking-tight text-[#071B35] leading-tight">
+              Five Strategic Operating Companies
+            </h2>
+            <p class="text-base text-[#526071] mt-4 leading-relaxed">
+              Hansai Corp oversees a synergistic portfolio of operating entities serving critical industrial, infrastructure, logistics, energy, international trade, and agro-industrial supply chains.
+            </p>
+          </div>
+        </div>
+
+        <!-- Quick Division Jump Navigation -->
+        <div id="portfolio-quick-nav" class="flex flex-wrap gap-2.5 mb-12"></div>
+
+        <!-- Five Business Division Sections -->
+        <div id="portfolio-divisions" class="space-y-10"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. CORPORATE PRESENCE
+         ====================================================================== -->
+    <section id="presence" class="py-20 lg:py-28 bg-[#071B35] bg-navy-grid text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div data-reveal class="max-w-3xl mb-14">
+          <div class="inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.22em] text-[#93C5FD] mb-3">
+            <span class="w-6 h-[1.5px] bg-[#93C5FD]"></span>
+            <span>Corporate Presence</span>
+          </div>
+          <h2 class="font-display text-3xl sm:text-4xl lg:text-[44px] font-bold tracking-tight text-white leading-tight mb-4">
+            Growing Across Indonesia. Connecting With The World.
+          </h2>
+          <p class="text-base sm:text-lg text-slate-300 leading-relaxed">
+            From our corporate headquarters in Jakarta, Hansai Corp coordinates national operations across Indonesia and connects domestic industrial capacity with international trade and partner networks.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Interactive Indonesia & Global Map -->
+          <div data-reveal class="lg:col-span-7">
+            <div id="presence-map-container"></div>
+          </div>
+
+          <!-- Three Presence Tiers -->
+          <div data-reveal data-delay="0.1" class="lg:col-span-5 space-y-4" id="presence-cards"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. CORPORATE GOVERNANCE
+         ====================================================================== -->
+    <section id="governance" class="py-20 lg:py-28 bg-[#F3F5F7] border-b border-[#DCE2E8]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div data-reveal class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-14">
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.22em] text-[#31577C] mb-3">
+              <span class="w-6 h-[1.5px] bg-[#31577C]"></span>
+              <span>Corporate Governance</span>
+            </div>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#071B35]">
+              Institutional Oversight &amp; Disciplined Management
+            </h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p class="text-base text-[#526071] leading-relaxed">
+              Every operating company within Hansai Corp operates under unified holding governance, financial accountability, and structured risk management standards.
+            </p>
+          </div>
+        </div>
+
+        <div id="governance-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. SUSTAINABILITY
+         ====================================================================== -->
+    <section id="sustainability" class="py-20 lg:py-28 bg-white border-b border-[#DCE2E8]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-14">
+          <div data-reveal class="lg:col-span-6">
+            <div class="inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.22em] text-[#31577C] mb-3">
+              <span class="w-6 h-[1.5px] bg-[#31577C]"></span>
+              <span>Sustainability</span>
+            </div>
+            <h2 class="font-display text-3xl sm:text-4xl lg:text-[42px] font-bold tracking-tight text-[#071B35] leading-tight mb-5">
+              Creating Sustainable Value for Generations.
+            </h2>
+            <p class="text-base sm:text-lg text-[#202B38] leading-relaxed mb-5">
+              Hansai Corp embeds long-term environmental stewardship and economic resilience into how our operating businesses develop energy infrastructure, build civil assets, process agricultural resources, and move goods across borders.
+            </p>
+            <p class="text-sm text-[#526071] leading-relaxed">
+              Our sustainability framework aligns directly with the core industrial mandates of our portfolio companies—pairing measurable operational discipline with enduring contributions to Indonesia’s industrial development.
+            </p>
+          </div>
+
+          <div data-reveal data-delay="0.1" class="lg:col-span-6">
+            <div class="relative overflow-hidden border border-[#DCE2E8]">
+              <img
+                src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1400&q=80"
+                alt="Clean energy transmission and sustainable industrial infrastructure"
+                loading="lazy"
+                class="w-full h-72 sm:h-80 object-cover object-center"
+              />
+              <div class="bg-[#071B35] text-white px-6 py-4 flex items-center justify-between text-xs uppercase tracking-[0.16em]">
+                <span>Responsible Growth &amp; Industrial Stewardship</span>
+                <span class="text-[#93C5FD]">Long-Term Mandate</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="sustainability-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. NEWS & INSIGHTS
+         ====================================================================== -->
+    <section id="news" class="py-20 lg:py-28 bg-[#F3F5F7] border-b border-[#DCE2E8]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div data-reveal class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div>
+            <div class="inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.22em] text-[#31577C] mb-3">
+              <span class="w-6 h-[1.5px] bg-[#31577C]"></span>
+              <span>News &amp; Insights</span>
+            </div>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#071B35]">
+              Corporate Editorial &amp; Sector Perspectives
+            </h2>
+            <p class="text-base text-[#526071] mt-3 max-w-2xl">
+              Official briefings, industry analyses, and verified group disclosures across Hansai Corp’s strategic sectors.
+            </p>
+          </div>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div id="insights-filters" class="flex flex-wrap gap-2 mb-10"></div>
+
+        <!-- Insights Cards Grid -->
+        <div id="insights-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         8. CAREERS
+         ====================================================================== -->
+    <section id="careers" class="py-20 lg:py-28 bg-white border-b border-[#DCE2E8]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-14">
+          <div data-reveal class="lg:col-span-6">
+            <div class="inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.22em] text-[#31577C] mb-3">
+              <span class="w-6 h-[1.5px] bg-[#31577C]"></span>
+              <span>Careers</span>
+            </div>
+            <h2 class="font-display text-3xl sm:text-4xl lg:text-[42px] font-bold tracking-tight text-[#071B35] leading-tight mb-5">
+              Build Your Career With Hansai Corp.
+            </h2>
+            <p class="text-base sm:text-lg text-[#202B38] leading-relaxed mb-5">
+              As an expanding Indonesian corporate holding group, Hansai Corp seeks principled professionals, engineers, trade specialists, and commercial leaders who value institutional integrity and real-economy impact.
+            </p>
+            <p class="text-sm text-[#526071] leading-relaxed mb-8">
+              Working across our holding office and operating subsidiaries offers cross-industry exposure, structured leadership development, and direct participation in projects shaping Indonesia’s logistics, energy, construction, trade, and agro-industrial landscape.
+            </p>
+
+            <div class="flex flex-wrap gap-4">
+              <button
+                type="button"
+                data-inquiry-intent="Careers & Talent"
+                class="bg-[#071B35] hover:bg-[#31577C] text-white text-xs font-bold uppercase tracking-[0.16em] px-7 py-4 transition-colors cursor-pointer"
+              >
+                Recruitment Inquiries
+              </button>
+              <button
+                type="button"
+                data-inquiry-intent="Business Partnership"
+                class="border border-[#071B35] text-[#071B35] hover:bg-[#071B35] hover:text-white text-xs font-bold uppercase tracking-[0.16em] px-7 py-4 transition-colors cursor-pointer"
+              >
+                Partnership Inquiries
+              </button>
+            </div>
+          </div>
+
+          <div data-reveal data-delay="0.1" class="lg:col-span-6">
+            <div class="relative overflow-hidden border border-[#DCE2E8]">
+              <img
+                src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1400&q=80"
+                alt="Corporate strategy and executive leadership planning"
+                loading="lazy"
+                class="w-full h-80 object-cover object-center"
+              />
+              <div class="p-6 bg-[#F3F5F7] border-t border-[#DCE2E8]">
+                <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[#31577C] mb-1.5">
+                  Professional Development
+                </p>
+                <p class="text-sm text-[#202B38] leading-relaxed">
+                  Structured mentorship, cross-subsidiary project rotation, and governance-led executive accountability across five operating industries.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="careers-pathways" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         9. CONTACT
+         ====================================================================== -->
+    <section id="contact" class="py-20 lg:py-28 bg-[#F3F5F7]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div data-reveal class="max-w-3xl mb-14">
+          <div class="inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.22em] text-[#31577C] mb-3">
+            <span class="w-6 h-[1.5px] bg-[#31577C]"></span>
+            <span>Contact</span>
+          </div>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#071B35] mb-3">
+            Corporate &amp; Business Partnership Inquiries
+          </h2>
+          <p class="text-base text-[#526071] leading-relaxed">
+            Connect with Hansai Corp in Jakarta, Indonesia for holding-level inquiries, institutional partnerships, subsidiary introductions, or talent engagement.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <!-- Corporate Inquiry Form -->
+          <div data-reveal class="lg:col-span-7 bg-white border border-[#DCE2E8] p-7 sm:p-10">
+            <h3 class="font-display text-xl font-bold text-[#071B35] mb-6 pb-4 border-b border-[#DCE2E8]">
+              Submit an Inquiry
+            </h3>
+
+            <form id="corporate-inquiry-form" novalidate class="space-y-5">
+              <div id="inquiry-error" class="hidden p-3.5 bg-red-50 border border-red-200 text-xs font-medium text-red-800"></div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="inquiry-type" class="block text-xs font-semibold uppercase tracking-wider text-[#202B38] mb-2">
+                    Inquiry Category
+                  </label>
+                  <select
+                    id="inquiry-type"
+                    name="inquiryType"
+                    class="w-full border border-[#DCE2E8] bg-white px-3.5 py-3 text-sm text-[#202B38] focus:outline-none focus:border-[#071B35]"
+                  >
+                    <option value="Corporate Inquiry">Corporate Inquiry</option>
+                    <option value="Business Partnership">Business Partnership</option>
+                    <option value="Subsidiary Engagement">Subsidiary Engagement</option>
+                    <option value="Careers & Talent">Careers &amp; Talent</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="inquiry-division" class="block text-xs font-semibold uppercase tracking-wider text-[#202B38] mb-2">
+                    Relevant Entity
+                  </label>
+                  <select
+                    id="inquiry-division"
+                    name="division"
+                    class="w-full border border-[#DCE2E8] bg-white px-3.5 py-3 text-sm text-[#202B38] focus:outline-none focus:border-[#071B35]"
+                  >
+                    <option value="HANSAI CORP (Holding Office)">HANSAI CORP (Holding Office)</option>
+                    <option value="HANSAI FREIGHT">HANSAI FREIGHT</option>
+                    <option value="EMERALD ENERGIES">EMERALD ENERGIES</option>
+                    <option value="WIJAYA CONSTRUCTION">WIJAYA CONSTRUCTION</option>
+                    <option value="GLOBAL EXPOR INDONESIA">GLOBAL EXPOR INDONESIA</option>
+                    <option value="AGRINUSA INDUSTRIES">AGRINUSA INDUSTRIES</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="full-name" class="block text-xs font-semibold uppercase tracking-wider text-[#202B38] mb-2">
+                    Full Name <span class="text-[#31577C]">*</span>
+                  </label>
+                  <input
+                    id="full-name"
+                    name="fullName"
+                    type="text"
+                    required
+                    placeholder="Your full name"
+                    class="w-full border border-[#DCE2E8] px-3.5 py-3 text-sm text-[#202B38] focus:outline-none focus:border-[#071B35]"
+                  />
+                </div>
+
+                <div>
+                  <label for="organization" class="block text-xs font-semibold uppercase tracking-wider text-[#202B38] mb-2">
+                    Company / Institution
+                  </label>
+                  <input
+                    id="organization"
+                    name="organization"
+                    type="text"
+                    placeholder="Organization name"
+                    class="w-full border border-[#DCE2E8] px-3.5 py-3 text-sm text-[#202B38] focus:outline-none focus:border-[#071B35]"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-[#202B38] mb-2">
+                  Corporate Email <span class="text-[#31577C]">*</span>
+                </label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  required
+                  placeholder="name@company.com"
+                  class="w-full border border-[#DCE2E8] px-3.5 py-3 text-sm text-[#202B38] focus:outline-none focus:border-[#071B35]"
+                />
+              </div>
+
+              <div>
+                <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-[#202B38] mb-2">
+                  Inquiry Details <span class="text-[#31577C]">*</span>
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  required
+                  placeholder="Describe your corporate inquiry, partnership scope, or target business division..."
+                  class="w-full border border-[#DCE2E8] px-3.5 py-3 text-sm text-[#202B38] focus:outline-none focus:border-[#071B35]"
+                ></textarea>
+              </div>
+
+              <div class="pt-2">
+                <button
+                  type="submit"
+                  class="w-full sm:w-auto bg-[#071B35] hover:bg-[#31577C] text-white text-xs font-bold uppercase tracking-[0.18em] px-8 py-4 transition-colors cursor-pointer"
+                >
+                  Prepare Corporate Inquiry
+                </button>
+              </div>
+            </form>
+
+            <!-- Inquiry Confirmation State -->
+            <div id="inquiry-confirmation" class="hidden space-y-5">
+              <div class="p-5 bg-[#F3F5F7] border-l-4 border-[#071B35]">
+                <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[#31577C] mb-1">
+                  Inquiry Prepared
+                </p>
+                <h4 class="font-display text-lg font-bold text-[#071B35] mb-2">
+                  Thank you for preparing your corporate inquiry for Hansai Corp.
+                </h4>
+                <p class="text-sm text-[#526071] leading-relaxed">
+                  Your structured inquiry brief is formatted below. For direct subsidiary commercial requests, you may also reach the respective operating company via its official website.
+                </p>
+              </div>
+
+              <pre
+                id="inquiry-summary-text"
+                class="bg-[#071B35] text-slate-100 p-5 text-xs leading-relaxed whitespace-pre-wrap font-mono border border-[#071B35]"
+              ></pre>
+
+              <div class="flex flex-wrap gap-3">
+                <button
+                  type="button"
+                  id="copy-inquiry-btn"
+                  class="bg-[#071B35] hover:bg-[#31577C] text-white text-xs font-semibold uppercase tracking-wider px-5 py-3 transition-colors cursor-pointer"
+                >
+                  Copy Inquiry Summary
+                </button>
+                <button
+                  type="button"
+                  id="reset-inquiry-btn"
+                  class="border border-[#DCE2E8] hover:border-[#071B35] text-[#202B38] text-xs font-semibold uppercase tracking-wider px-5 py-3 transition-colors cursor-pointer"
+                >
+                  Submit Another Inquiry
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Corporate Headquarters Info & Jakarta Regional Map -->
+          <div data-reveal data-delay="0.1" class="lg:col-span-5 space-y-6">
+            <div class="bg-[#071B35] text-white p-7 sm:p-8 border border-[#071B35]">
+              <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#93C5FD] mb-2">
+                Corporate Identity
+              </p>
+              <h3 class="font-display text-2xl font-bold text-white mb-1">HANSAI CORP</h3>
+              <p class="text-sm text-slate-300 mb-6">
+                Building Businesses. Connecting Industries. Creating Growth.
+              </p>
+
+              <div class="space-y-4 pt-5 border-t border-white/15 text-sm">
+                <div>
+                  <span class="block text-[11px] uppercase tracking-[0.18em] text-slate-400 mb-1">Headquarters</span>
+                  <span class="font-medium text-white">Jakarta, Indonesia</span>
+                </div>
+                <div>
+                  <span class="block text-[11px] uppercase tracking-[0.18em] text-slate-400 mb-1">Corporate Scope</span>
+                  <span class="text-slate-200">
+                    Diversified Holding Group — Logistics, Energy, Construction, International Trade, and Agribusiness
+                  </span>
+                </div>
+                <div>
+                  <span class="block text-[11px] uppercase tracking-[0.18em] text-slate-400 mb-1">Operating Company Portals</span>
+                  <span class="text-slate-300 text-xs leading-relaxed block">
+                    Direct commercial contact channels for each division are accessible on their verified official websites in the Business Portfolio section.
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Jakarta, Indonesia Regional Map Embed (Without fabricated street address) -->
+            <div class="bg-white border border-[#DCE2E8] overflow-hidden">
+              <div class="px-5 py-3.5 border-b border-[#DCE2E8] flex items-center justify-between">
+                <span class="text-xs font-semibold uppercase tracking-[0.16em] text-[#071B35]">
+                  Jakarta, Indonesia
+                </span>
+                <span class="text-[11px] text-[#526071]">Corporate Headquarters Region</span>
+              </div>
+              <div class="aspect-[16/10] w-full bg-[#F3F5F7]">
+                <iframe
+                  title="Jakarta, Indonesia Map"
+                  src="https://www.google.com/maps?q=Jakarta,Indonesia&output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  class="w-full h-full border-0"
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="bg-[#041124] text-slate-300 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+        <!-- Corporate Identity -->
+        <div class="lg:col-span-4 space-y-4">
+          <div class="flex items-center gap-3">
+            <img src="./Assets/logo-hansai-white.svg" alt="Hansai Corp" class="h-10 w-auto" />
+            <div>
+              <p class="font-display text-base font-bold tracking-[0.16em] text-white">HANSAI CORP</p>
+              <p class="text-[11px] uppercase tracking-[0.18em] text-slate-400">Jakarta, Indonesia</p>
+            </div>
+          </div>
+          <p class="text-sm text-slate-300 leading-relaxed max-w-sm">
+            An Indonesian diversified corporate holding group overseeing operating businesses across logistics, renewable energy, construction, international trade, and agribusiness.
+          </p>
+          <p class="text-xs font-medium tracking-[0.12em] uppercase text-[#93C5FD]">
+            Building Businesses. Connecting Industries. Creating Growth.
+          </p>
+        </div>
+
+        <!-- Corporate Navigation -->
+        <div class="lg:col-span-2">
+          <h4 class="text-xs font-semibold uppercase tracking-[0.2em] text-white mb-4">Navigation</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+            <li><a href="#businesses" class="hover:text-white transition-colors">Our Businesses</a></li>
+            <li><a href="#presence" class="hover:text-white transition-colors">Our Presence</a></li>
+            <li><a href="#governance" class="hover:text-white transition-colors">Governance</a></li>
+            <li><a href="#sustainability" class="hover:text-white transition-colors">Sustainability</a></li>
+            <li><a href="#news" class="hover:text-white transition-colors">News &amp; Insights</a></li>
+            <li><a href="#careers" class="hover:text-white transition-colors">Careers</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Portfolio Anchors -->
+        <div class="lg:col-span-3">
+          <h4 class="text-xs font-semibold uppercase tracking-[0.2em] text-white mb-4">Business Portfolio</h4>
+          <ul id="footer-portfolio-links" class="space-y-2.5"></ul>
+        </div>
+
+        <!-- Official Subsidiary Links -->
+        <div class="lg:col-span-3">
+          <h4 class="text-xs font-semibold uppercase tracking-[0.2em] text-white mb-4">Official Subsidiary Websites</h4>
+          <ul id="footer-official-links" class="space-y-2.5"></ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>&copy; 2026 Hansai Corp. All rights reserved.</p>
+        <p>Corporate Headquarters &mdash; Jakarta, Indonesia</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       EDITORIAL BRIEFING READER MODAL
+       ======================================================================== -->
+  <div
+    id="insight-modal"
+    class="hidden fixed inset-0 z-50 bg-[#041124]/80 backdrop-blur-sm items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="insight-modal-title"
+  >
+    <div class="bg-white max-w-2xl w-full border border-[#DCE2E8] shadow-2xl overflow-hidden">
+      <div class="bg-[#071B35] text-white px-6 py-4 flex items-center justify-between gap-4">
+        <span id="insight-modal-meta" class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#93C5FD]"></span>
+        <button
+          id="insight-modal-close"
+          type="button"
+          aria-label="Close briefing"
+          class="text-slate-300 hover:text-white p-1 transition-colors cursor-pointer"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="p-7 sm:p-9 max-h-[75vh] overflow-y-auto">
+        <h3 id="insight-modal-title" class="font-display text-2xl font-bold text-[#071B35] leading-snug mb-6"></h3>
+        <div id="insight-modal-body"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modular Vanilla JS Entry -->
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
